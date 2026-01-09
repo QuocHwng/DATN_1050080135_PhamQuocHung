@@ -1,0 +1,22 @@
+# --- CHẶN RÁC PYTHON / DJANGO (Quan trọng nhất) ---
+**/venv/
+**/env/
+**/.env
+**/__pycache__/
+**/*.py[cod]
+**/db.sqlite3
+**/media/
+
+# --- CHẶN RÁC FLUTTER (Hỗ trợ thêm) ---
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+
+# --- CHẶN FILE HỆ THỐNG ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
