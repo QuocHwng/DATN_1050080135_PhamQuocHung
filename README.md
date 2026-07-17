@@ -1,15 +1,15 @@
 Link source code: https://github.com/QuocHwng/DATN_1050080135_PhamQuocHung.git
 Link youtube hướng dẫn sử dung app: https://youtu.be/XlVH5U5ug1E?si=4iejVlqfS6EFAKhK
 
-=====================================================
+
 HỆ THỐNG QUẢN LÝ PHÒNG KHÁM - HƯỚNG DẪN CÀI ĐẶT
-=====================================================
+
 
 Dự án này bao gồm hai thành phần: Backend (Django API) và Frontend (Flutter App).
 Tài liệu này hướng dẫn cài đặt cho cả Lập trình viên và Người dùng cuối.
 
 -----------------------------------------------------
-PHẦN A: CÀI ĐẶT BACKEND (DÀNH CHO LẬP TRÌNH VIÊN)
+CÀI ĐẶT BACKEND (DÀNH CHO LẬP TRÌNH VIÊN)
 -----------------------------------------------------
 
 YÊU CẦU:
@@ -58,7 +58,7 @@ CÁC BƯỚC:
 
 
 -----------------------------------------------------
-PHẦN B: CÀI ĐẶT FRONTEND (DÀNH CHO LẬP TRÌNH VIÊN)
+CÀI ĐẶT FRONTEND (DÀNH CHO LẬP TRÌNH VIÊN)
 -----------------------------------------------------
 
 YÊU CẦU:
@@ -109,10 +109,10 @@ CÁC BƯỚC:
    - Khi màn hình cài đặt hiện ra, nhấn "Cài đặt" (Install).
    - Nếu có cảnh báo bảo mật, chọn "Tiếp tục cài đặt" (Install anyway).
    - Chờ quá trình hoàn tất và nhấn "Mở" (Open) để khởi động ứng dụng.
+4. Tổng quan ứng dụng
+   - Đây là dự án xây dựng hệ thống quản lý phòng khám với kiến trúc Backend sử dụng Django REST Framework và ứng dụng di động phát triển bằng Flutter. Hệ thống được thiết kế nhằm hỗ trợ quản lý bệnh nhân, lịch khám, hồ sơ bệnh án và quy trình làm việc của bác sĩ, đồng thời tích hợp chatbot AI để nâng cao trải nghiệm người dùng và hỗ trợ tra cứu thông tin theo ngữ cảnh.
 
 LƯU Ý QUAN TRỌNG:
 Để ứng dụng hoạt động, điện thoại của bạn cần phải kết nối vào cùng một mạng Wi-Fi với máy tính đang chạy server backend.
 
------------------------------------------------------
-KẾT THÚC HƯỚNG DẪN
------------------------------------------------------
+
